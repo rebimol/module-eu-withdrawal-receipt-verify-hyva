@@ -9,7 +9,7 @@
 
 Companion to [`mageme/module-eu-withdrawal-receipt-verify`](https://mageme.com/magento-2-withdrawal-button-extension.html) (Pro). Re-renders the public verify page with the Hyva design system. Install it when you run **Receipt Verify (Pro) on a Hyva theme**.
 
-**[Documentation](https://docs.mageme.com)** · **[Get EU Withdrawal Pro](https://mageme.com/magento-2-withdrawal-button-extension.html)**
+**[Documentation](https://eu-withdrawal.docs.mageme.com/get-started/installation#packages-for-a-hyv-storefront)** · **[Get EU Withdrawal Pro](https://mageme.com/magento-2-withdrawal-button-extension.html)**
 
 ---
 
@@ -51,11 +51,11 @@ Need a feature an extension doesn't cover, or a bespoke Magento build? MageMe ta
 
 ## Support
 
-- Documentation: [docs.mageme.com](https://docs.mageme.com)
+- Documentation: [eu-withdrawal.docs.mageme.com](https://eu-withdrawal.docs.mageme.com/get-started/installation#packages-for-a-hyv-storefront)
 
 ## Legal disclaimer
 
-This is a **technical theme-compatibility shim** — it re-renders the verify page in Tailwind and adds or removes no compliance functionality (the hash algorithm, retention and rate-limit policy are unchanged). The merchant is responsible for verifying it renders correctly under their Hyva theme and version. See the base module's [full disclaimer](https://docs.mageme.com).
+This is a **technical theme-compatibility shim** — it re-renders the verify page in Tailwind and adds or removes no compliance functionality (the hash algorithm, retention and rate-limit policy are unchanged). The merchant is responsible for verifying it renders correctly under their Hyva theme and version. See the base module's [full disclaimer](https://eu-withdrawal.docs.mageme.com/get-started/installation#packages-for-a-hyv-storefront).
 
 ## License
 
